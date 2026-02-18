@@ -1,0 +1,23 @@
+# SSL certificates
+proxy/nginx/ssl/
+
+# Environment files
+.env
+proxy/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.xls
